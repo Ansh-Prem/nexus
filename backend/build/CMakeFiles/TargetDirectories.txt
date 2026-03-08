@@ -1,0 +1,3 @@
+/mnt/c/Users/premh/Desktop/BOOST/nexus/backend/build/CMakeFiles/nexus.dir
+/mnt/c/Users/premh/Desktop/BOOST/nexus/backend/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/premh/Desktop/BOOST/nexus/backend/build/CMakeFiles/rebuild_cache.dir

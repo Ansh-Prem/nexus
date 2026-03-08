@@ -1,0 +1,8 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "threads": 4,
+  "mongo_uri": "mongodb://localhost:27017",
+  "db_name": "chatApp",
+  "jwt_secret": "CHANGE_ME_TO_A_LONG_RANDOM_SECRET"
+}
